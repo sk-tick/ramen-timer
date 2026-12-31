@@ -6,7 +6,7 @@ const startLabel = document.getElementById("start-label");
 const resetButton = document.getElementById("reset");
 const presetButtons = document.querySelectorAll(".preset");
 
-let selectedSeconds = 240;
+let selectedSeconds = 180;
 let remainingSeconds = selectedSeconds;
 let intervalId = null;
 let endTime = null;
