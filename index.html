@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ラーメンタイマー</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="timer-card">
+      <div class="steam" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <header>
+        <p class="eyebrow">RAMEN TIMER</p>
+        <h1>ラーメンタイマー</h1>
+      </header>
+
+      <section class="presets" aria-label="茹で時間を選択">
+        <button class="preset" type="button" data-seconds="180">
+          <span>やわらかめ</span>
+          <strong>3:00</strong>
+        </button>
+        <button class="preset active" type="button" data-seconds="240">
+          <span>標準</span>
+          <strong>4:00</strong>
+        </button>
+        <button class="preset" type="button" data-seconds="300">
+          <span>かため</span>
+          <strong>5:00</strong>
+        </button>
+      </section>
+
+      <section class="clock" aria-live="polite">
+        <div id="time" class="time">4:00</div>
+        <p id="status" class="status">麺をお湯に入れたらスタート</p>
+      </section>
+
+      <div class="controls">
+        <button id="start" class="primary" type="button">
+          <span id="start-icon" aria-hidden="true">▶</span>
+          <span id="start-label">スタート</span>
+        </button>
+        <button id="reset" class="reset" type="button" aria-label="リセット">↻</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
